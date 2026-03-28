@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Secrets & local env (keep keys out of git)
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+
+# Logs & caches
+*.log
+npm-debug.log*
+.cache/
+
+# Bun (if using install cache outside node_modules)
+.bun/
+
+# Composio upload / Cursor session collector output (local only)
+agent-sessions/
+
+# setup.sh marker
+.start-timestamp
+

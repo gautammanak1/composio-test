@@ -1,0 +1,22 @@
+{
+  "gmail": {
+    "GMAIL_LIST_MESSAGES": "pass",
+    "GMAIL_GET_MESSAGE": "pass",
+    "GMAIL_SEND_MESSAGE": "pass",
+    "GMAIL_LIST_LABELS": "pass",
+    "GMAIL_GET_PROFILE": "pass",
+    "GMAIL_CREATE_DRAFT": "pass",
+    "GMAIL_LIST_THREADS": "pass",
+    "GMAIL_TRASH_MESSAGE": "pass",
+    "GMAIL_LIST_FOLDERS": "pass",
+    "GMAIL_ARCHIVE_MESSAGE": "pass"
+  },
+  "googlecalendar": {
+    "GOOGLECALENDAR_LIST_EVENTS": "pass",
+    "GOOGLECALENDAR_CREATE_EVENT": "pass",
+    "GOOGLECALENDAR_GET_EVENT": "pass",
+    "GOOGLECALENDAR_LIST_CALENDARS": "pass",
+    "GOOGLECALENDAR_DELETE_EVENT": "pass",
+    "GOOGLECALENDAR_LIST_REMINDERS": "pass"
+  }
+}

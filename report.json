@@ -1,0 +1,769 @@
+{
+  "timestamp": "2026-03-28T18:26:35.268Z",
+  "total_endpoints": 16,
+  "results": [
+    {
+      "tool_slug": "GMAIL_LIST_MESSAGES",
+      "method": "GET",
+      "path": "/gmail/v1/users/me/messages",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "GMAIL_LIST_MESSAGES: HTTP 200 — successful response (2xx); endpoint executed with the constructed request per readme.",
+      "response_body": {
+        "messages": [
+          {
+            "id": "19d35a605667a023",
+            "threadId": "19d35a605667a023"
+          },
+          {
+            "id": "19d35a604ebbc983",
+            "threadId": "19d35a604ebbc983"
+          },
+          {
+            "id": "19d35a3205478764",
+            "threadId": "19d35a3205478764"
+          },
+          {
+            "id": "19d359f2fde6f413",
+            "threadId": "19d359f2fde6f413"
+          },
+          {
+            "id": "19d359f2f34eacec",
+            "threadId": "19d359f2f34eacec"
+          },
+          {
+            "id": "19d359d7495c6b03",
+            "threadId": "19d359d7495c6b03"
+          },
+          {
+            "id": "19d359cc87ddb3d3",
+            "threadId": "19d359cc87ddb3d3"
+          },
+          {
+            "id": "19d359b172470156",
+            "threadId": "19d359b172470156"
+          },
+          {
+            "id": "19d3599d102d807a",
+            "threadId": "19d3599d102d807a"
+          },
+          {
+            "id": "19d3597d0583991a",
+            "threadId": "19d3597d0583991a"
+          }
+        ],
+        "nextPageToken": "10605126936642782479",
+        "resultSizeEstimate": 201
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/gmail.readonly"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GMAIL_GET_MESSAGE",
+      "method": "GET",
+      "path": "/gmail/v1/users/me/messages/{messageId}",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "GMAIL_GET_MESSAGE: HTTP 200 — successful response (2xx); endpoint executed with the constructed request per readme.",
+      "response_body": {
+        "id": "19d35a605667a023",
+        "threadId": "19d35a605667a023",
+        "labelIds": [
+          "DRAFT"
+        ],
+        "snippet": "Automated probe from endpoint-tester (safe to delete).",
+        "sizeEstimate": 453,
+        "historyId": "122377",
+        "internalDate": "1774721565000"
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/gmail.readonly"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GMAIL_SEND_MESSAGE",
+      "method": "POST",
+      "path": "/gmail/v1/users/me/messages/send",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "GMAIL_SEND_MESSAGE: HTTP 200 — successful response (2xx); endpoint executed with the constructed request per readme.",
+      "response_body": {
+        "id": "19d35b2a11c17356",
+        "threadId": "19d35b2a11c17356",
+        "labelIds": [
+          "UNREAD",
+          "SENT",
+          "INBOX"
+        ]
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/gmail.send"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GMAIL_LIST_LABELS",
+      "method": "GET",
+      "path": "/gmail/v1/users/me/labels",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "GMAIL_LIST_LABELS: HTTP 200 — successful response (2xx); endpoint executed with the constructed request per readme.",
+      "response_body": {
+        "labels": [
+          {
+            "id": "CHAT",
+            "name": "CHAT",
+            "messageListVisibility": "hide",
+            "labelListVisibility": "labelHide",
+            "type": "system"
+          },
+          {
+            "id": "SENT",
+            "name": "SENT",
+            "type": "system"
+          },
+          {
+            "id": "INBOX",
+            "name": "INBOX",
+            "type": "system"
+          },
+          {
+            "id": "IMPORTANT",
+            "name": "IMPORTANT",
+            "messageListVisibility": "hide",
+            "labelListVisibility": "labelHide",
+            "type": "system"
+          },
+          {
+            "id": "TRASH",
+            "name": "TRASH",
+            "messageListVisibility": "hide",
+            "labelListVisibility": "labelHide",
+            "type": "system"
+          },
+          {
+            "id": "DRAFT",
+            "name": "DRAFT",
+            "type": "system"
+          },
+          {
+            "id": "SPAM",
+            "name": "SPAM",
+            "messageListVisibility": "hide",
+            "labelListVisibility": "labelHide",
+            "type": "system"
+          },
+          {
+            "id": "CATEGORY_FORUMS",
+            "name": "CATEGORY_FORUMS",
+            "messageListVisibility": "hide",
+            "labelListVisibility": "labelHide",
+            "type": "system"
+          },
+          {
+            "id": "CATEGORY_UPDATES",
+            "name": "CATEGORY_UPDATES",
+            "messageListVisibility": "hide",
+            "labelListVisibility": "labelHide",
+            "type": "system"
+          },
+          {
+            "id": "CATEGORY_PERSONAL",
+            "name": "CATEGORY_PERSONAL",
+            "messageListVisibility": "hide",
+            "labelListVisibility": "labelHide",
+            "type": "system"
+          },
+          {
+            "id": "CATEGORY_PROMOTIONS",
+            "name": "CATEGORY_PROMOTIONS",
+            "messageListVisibility": "hide",
+            "labelListVisibility": "labelHide",
+            "type": "system"
+          },
+          {
+            "id": "CATEGORY_SOCIAL",
+            "name": "CATEGORY_SOCIAL",
+            "messageListVisibility": "hide",
+            "labelListVisibility": "labelHide",
+            "type": "system"
+          },
+          {
+            "id": "STARRED",
+            "name": "STARRED",
+            "type": "system"
+          },
+          {
+            "id": "UNREAD",
+            "name": "UNREAD",
+            "type": "system"
+          }
+        ]
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/gmail.labels"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GMAIL_GET_PROFILE",
+      "method": "GET",
+      "path": "/gmail/v1/users/me/profile",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "GMAIL_GET_PROFILE: HTTP 200 — successful response (2xx); endpoint executed with the constructed request per readme.",
+      "response_body": {
+        "emailAddress": "[redacted-email]",
+        "messagesTotal": 558,
+        "threadsTotal": 553,
+        "historyId": "122459"
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/gmail.readonly"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GMAIL_CREATE_DRAFT",
+      "method": "POST",
+      "path": "/gmail/v1/users/me/drafts",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "GMAIL_CREATE_DRAFT: HTTP 200 — successful response (2xx); endpoint executed with the constructed request per readme.",
+      "response_body": {
+        "id": "r-6313610112825982364",
+        "message": {
+          "id": "19d35b2a0e0c74a6",
+          "threadId": "19d35b2a0e0c74a6",
+          "labelIds": [
+            "DRAFT"
+          ]
+        }
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/gmail.compose"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GMAIL_LIST_THREADS",
+      "method": "GET",
+      "path": "/gmail/v1/users/me/threads",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "GMAIL_LIST_THREADS: HTTP 200 — successful response (2xx); endpoint executed with the constructed request per readme.",
+      "response_body": {
+        "threads": [
+          {
+            "id": "19d35a605667a023",
+            "snippet": "Automated probe from endpoint-tester (safe to delete).",
+            "historyId": "122377"
+          },
+          {
+            "id": "19d35a604ebbc983",
+            "snippet": "Automated probe from endpoint-tester (safe to delete).",
+            "historyId": "122430"
+          },
+          {
+            "id": "19d35a3205478764",
+            "snippet": "Automated probe from endpoint-tester (safe to delete).",
+            "historyId": "122299"
+          },
+          {
+            "id": "19d359f2fde6f413",
+            "snippet": "Automated probe from endpoint-tester (safe to delete).",
+            "historyId": "121889"
+          },
+          {
+            "id": "19d359f2f34eacec",
+            "snippet": "Automated probe from endpoint-tester (safe to delete).",
+            "historyId": "122061"
+          },
+          {
+            "id": "19d359d7495c6b03",
+            "snippet": "Automated probe from endpoint-tester (safe to delete).",
+            "historyId": "121816"
+          },
+          {
+            "id": "19d359cc87ddb3d3",
+            "snippet": "Automated probe from endpoint-tester (safe to delete).",
+            "historyId": "122095"
+          },
+          {
+            "id": "19d359b172470156",
+            "snippet": "Automated probe from endpoint-tester (safe to delete).",
+            "historyId": "122023"
+          },
+          {
+            "id": "19d3599d102d807a",
+            "snippet": "Automated probe from endpoint-tester (safe to delete).",
+            "historyId": "122129"
+          },
+          {
+            "id": "19d3597d0583991a",
+            "snippet": "Automated probe from endpoint-tester (safe to delete).",
+            "historyId": "122263"
+          }
+        ],
+        "nextPageToken": "10605126936642782479",
+        "resultSizeEstimate": 201
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/gmail.readonly"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GMAIL_TRASH_MESSAGE",
+      "method": "POST",
+      "path": "/gmail/v1/users/me/messages/{messageId}/trash",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "GMAIL_TRASH_MESSAGE: HTTP 200 — successful response (2xx); endpoint executed with the constructed request per readme.",
+      "response_body": {
+        "id": "19d35a605667a023",
+        "threadId": "19d35a605667a023",
+        "labelIds": [
+          "DRAFT",
+          "TRASH"
+        ]
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/gmail.modify"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GMAIL_LIST_FOLDERS",
+      "method": "GET",
+      "path": "/gmail/v1/users/me/labels",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "GMAIL_LIST_FOLDERS: HTTP 200 — successful response (2xx); endpoint executed with the constructed request per readme.",
+      "response_body": {
+        "labels": [
+          {
+            "id": "CHAT",
+            "name": "CHAT",
+            "messageListVisibility": "hide",
+            "labelListVisibility": "labelHide",
+            "type": "system"
+          },
+          {
+            "id": "SENT",
+            "name": "SENT",
+            "type": "system"
+          },
+          {
+            "id": "INBOX",
+            "name": "INBOX",
+            "type": "system"
+          },
+          {
+            "id": "IMPORTANT",
+            "name": "IMPORTANT",
+            "messageListVisibility": "hide",
+            "labelListVisibility": "labelHide",
+            "type": "system"
+          },
+          {
+            "id": "TRASH",
+            "name": "TRASH",
+            "messageListVisibility": "hide",
+            "labelListVisibility": "labelHide",
+            "type": "system"
+          },
+          {
+            "id": "DRAFT",
+            "name": "DRAFT",
+            "type": "system"
+          },
+          {
+            "id": "SPAM",
+            "name": "SPAM",
+            "messageListVisibility": "hide",
+            "labelListVisibility": "labelHide",
+            "type": "system"
+          },
+          {
+            "id": "CATEGORY_FORUMS",
+            "name": "CATEGORY_FORUMS",
+            "messageListVisibility": "hide",
+            "labelListVisibility": "labelHide",
+            "type": "system"
+          },
+          {
+            "id": "CATEGORY_UPDATES",
+            "name": "CATEGORY_UPDATES",
+            "messageListVisibility": "hide",
+            "labelListVisibility": "labelHide",
+            "type": "system"
+          },
+          {
+            "id": "CATEGORY_PERSONAL",
+            "name": "CATEGORY_PERSONAL",
+            "messageListVisibility": "hide",
+            "labelListVisibility": "labelHide",
+            "type": "system"
+          },
+          {
+            "id": "CATEGORY_PROMOTIONS",
+            "name": "CATEGORY_PROMOTIONS",
+            "messageListVisibility": "hide",
+            "labelListVisibility": "labelHide",
+            "type": "system"
+          },
+          {
+            "id": "CATEGORY_SOCIAL",
+            "name": "CATEGORY_SOCIAL",
+            "messageListVisibility": "hide",
+            "labelListVisibility": "labelHide",
+            "type": "system"
+          },
+          {
+            "id": "STARRED",
+            "name": "STARRED",
+            "type": "system"
+          },
+          {
+            "id": "UNREAD",
+            "name": "UNREAD",
+            "type": "system"
+          }
+        ]
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/gmail.readonly"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GMAIL_ARCHIVE_MESSAGE",
+      "method": "POST",
+      "path": "/gmail/v1/users/me/messages/{messageId}/modify",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "GMAIL_ARCHIVE_MESSAGE: HTTP 200 — successful response (2xx); endpoint executed with the constructed request per readme.",
+      "response_body": {
+        "id": "19d35a605667a023",
+        "threadId": "19d35a605667a023",
+        "labelIds": [
+          "DRAFT",
+          "TRASH"
+        ]
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/gmail.modify"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GOOGLECALENDAR_LIST_EVENTS",
+      "method": "GET",
+      "path": "/calendar/v3/calendars/primary/events",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "GOOGLECALENDAR_LIST_EVENTS: HTTP 200 — successful response (2xx); endpoint executed with the constructed request per readme.",
+      "response_body": {
+        "kind": "calendar#events",
+        "etag": "\"p32vpnrs5j71p60o\"",
+        "summary": "[redacted-email]",
+        "description": "",
+        "updated": "2026-03-28T18:12:49.639Z",
+        "timeZone": "Asia/Kolkata",
+        "accessRole": "owner",
+        "defaultReminders": [
+          {
+            "method": "popup",
+            "minutes": 30
+          }
+        ],
+        "nextPageToken": "Cj8KMAouCgwIobSgzgYQmNCOsQISHgocChpraHNoaGMwa2tydm4yYzlpNjhtcnBwa3J2MBoLCNi6oM4GEMCIoXjAPgE=",
+        "items": [
+          {
+            "kind": "calendar#event",
+            "etag": "\"3549440572613150\"",
+            "id": "05cqg15jn3v06f8cs5urve6s5m",
+            "status": "confirmed",
+            "htmlLink": "https://www.google.com/calendar/event?eid=MDVjcWcxNWpuM3YwNmY4Y3M1dXJ2ZTZzNW0gZ2F1dGFtbWFuYWsyQG0",
+            "created": "2026-03-28T17:25:50.000Z",
+            "updated": "2026-03-28T17:51:26.306Z",
+            "summary": "composio test",
+            "creator": {
+              "email": "[redacted-email]",
+              "self": true
+            },
+            "organizer": {
+              "email": "[redacted-email]",
+              "self": true
+            },
+            "start": {
+              "dateTime": "2026-03-28T23:45:00+05:30",
+              "timeZone": "Asia/Kolkata"
+            },
+            "end": {
+              "dateTime": "2026-03-29T00:45:00+05:30",
+              "timeZone": "Asia/Kolkata"
+            },
+            "iCalUID": "[redacted-email]",
+            "sequence": 0,
+            "attendees": [
+              {
+                "email": "[redacted-email]",
+                "responseStatus": "accepted"
+              },
+              {
+                "email": "[redacted-email]",
+                "organizer": true,
+                "self": true,
+                "responseStatus": "accepted"
+              }
+            ],
+            "hangoutLink": "https://meet.google.com/jiy-kjhh-tvd",
+            "conferenceData": {
+              "entryPoints": [
+                {
+                  "entryPointType": "video",
+                  "uri": "https://meet.google.com/jiy-kjhh-tvd",
+                  "label": "meet.google.com/jiy-kjhh-tvd"
+                }
+              ],
+              "conferenceSolution": {
+                "key": {
+                  "type": "hangoutsMeet"
+                },
+                "name": "Google Meet",
+                "iconUri": "https://fonts.gstatic.com/s/i/productlogos/meet_2020q4/v6/web-512dp/logo_meet_2020q4_color_2x_web_512dp.png"
+              },
+              "conferenceId": "jiy-kjhh-tvd"
+            },
+            "reminders": {
+              "useDefault": true
+            },
+            "eventType": "default"
+          }
+        ]
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/calendar.readonly"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GOOGLECALENDAR_CREATE_EVENT",
+      "method": "POST",
+      "path": "/calendar/v3/calendars/primary/events",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "GOOGLECALENDAR_CREATE_EVENT: HTTP 200 — successful response (2xx); endpoint executed with the constructed request per readme.",
+      "response_body": {
+        "kind": "calendar#event",
+        "etag": "\"3549444785074334\"",
+        "id": "l4d6hjii5msiikne253snk87ng",
+        "status": "confirmed",
+        "htmlLink": "https://www.google.com/calendar/event?eid=bDRkNmhqaWk1bXNpaWtuZTI1M3Nuazg3bmcgZ2F1dGFtbWFuYWsyQG0",
+        "created": "2026-03-28T18:26:32.000Z",
+        "updated": "2026-03-28T18:26:32.537Z",
+        "summary": "endpoint-tester probe event",
+        "creator": {
+          "email": "[redacted-email]",
+          "self": true
+        },
+        "organizer": {
+          "email": "[redacted-email]",
+          "self": true
+        },
+        "start": {
+          "dateTime": "2026-03-28T23:58:31+05:30",
+          "timeZone": "UTC"
+        },
+        "end": {
+          "dateTime": "2026-03-29T00:58:31+05:30",
+          "timeZone": "UTC"
+        },
+        "iCalUID": "[redacted-email]",
+        "sequence": 0,
+        "reminders": {
+          "useDefault": true
+        },
+        "eventType": "default"
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/calendar.events"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GOOGLECALENDAR_GET_EVENT",
+      "method": "GET",
+      "path": "/calendar/v3/calendars/primary/events/{eventId}",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "GOOGLECALENDAR_GET_EVENT: HTTP 200 — successful response (2xx); endpoint executed with the constructed request per readme.",
+      "response_body": {
+        "kind": "calendar#event",
+        "etag": "\"3549444785074334\"",
+        "id": "l4d6hjii5msiikne253snk87ng",
+        "status": "confirmed",
+        "htmlLink": "https://www.google.com/calendar/event?eid=bDRkNmhqaWk1bXNpaWtuZTI1M3Nuazg3bmcgZ2F1dGFtbWFuYWsyQG0",
+        "created": "2026-03-28T18:26:32.000Z",
+        "updated": "2026-03-28T18:26:32.537Z",
+        "summary": "endpoint-tester probe event",
+        "creator": {
+          "email": "[redacted-email]",
+          "self": true
+        },
+        "organizer": {
+          "email": "[redacted-email]",
+          "self": true
+        },
+        "start": {
+          "dateTime": "2026-03-28T23:58:31+05:30",
+          "timeZone": "UTC"
+        },
+        "end": {
+          "dateTime": "2026-03-29T00:58:31+05:30",
+          "timeZone": "UTC"
+        },
+        "iCalUID": "[redacted-email]",
+        "sequence": 0,
+        "reminders": {
+          "useDefault": true
+        },
+        "eventType": "default"
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/calendar.readonly"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GOOGLECALENDAR_LIST_CALENDARS",
+      "method": "GET",
+      "path": "/calendar/v3/users/me/calendarList",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "GOOGLECALENDAR_LIST_CALENDARS: HTTP 200 — successful response (2xx); endpoint executed with the constructed request per readme.",
+      "response_body": {
+        "kind": "calendar#calendarList",
+        "etag": "\"p32vpnrs5j71p60o\"",
+        "nextSyncToken": "CL-b74WZw5MDEhZnYXV0YW1tYW5hazJAZ21haWwuY29t",
+        "items": [
+          {
+            "kind": "calendar#calendarListEntry",
+            "etag": "\"1714857585002000\"",
+            "id": "en.indian#[redacted-email]",
+            "summary": "Holidays in India",
+            "description": "Holidays and Observances in India",
+            "timeZone": "Asia/Kolkata",
+            "colorId": "8",
+            "backgroundColor": "#16a765",
+            "foregroundColor": "#000000",
+            "selected": true,
+            "accessRole": "reader",
+            "defaultReminders": [],
+            "conferenceProperties": {
+              "allowedConferenceSolutionTypes": [
+                "hangoutsMeet"
+              ]
+            }
+          },
+          {
+            "kind": "calendar#calendarListEntry",
+            "etag": "\"1754014051126159\"",
+            "id": "[redacted-email]",
+            "summary": "[redacted-email]",
+            "timeZone": "Asia/Kolkata",
+            "colorId": "14",
+            "backgroundColor": "#9fe1e7",
+            "foregroundColor": "#000000",
+            "selected": true,
+            "accessRole": "owner",
+            "defaultReminders": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ],
+            "notificationSettings": {
+              "notifications": [
+                {
+                  "type": "eventCreation",
+                  "method": "email"
+                },
+                {
+                  "type": "eventChange",
+                  "method": "email"
+                },
+                {
+                  "type": "eventCancellation",
+                  "method": "email"
+                },
+                {
+                  "type": "eventResponse",
+                  "method": "email"
+                }
+              ]
+            },
+            "primary": true,
+            "conferenceProperties": {
+              "allowedConferenceSolutionTypes": [
+                "hangoutsMeet"
+              ]
+            }
+          }
+        ]
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/calendar.readonly"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GOOGLECALENDAR_DELETE_EVENT",
+      "method": "DELETE",
+      "path": "/calendar/v3/calendars/primary/events/{eventId}",
+      "status": "valid",
+      "http_status_code": 204,
+      "response_summary": "GOOGLECALENDAR_DELETE_EVENT: HTTP 204 — successful response (2xx); endpoint executed with the constructed request per readme.",
+      "response_body": "",
+      "required_scopes": [
+        "https://www.googleapis.com/auth/calendar.events"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GOOGLECALENDAR_LIST_REMINDERS",
+      "method": "GET",
+      "path": "/calendar/v3/calendars/primary",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "GOOGLECALENDAR_LIST_REMINDERS: HTTP 200 — successful response (2xx); endpoint executed with the constructed request per readme.",
+      "response_body": {
+        "kind": "calendar#calendar",
+        "etag": "\"JqGL2kdnEYlFEbwlIZvfSdA48f8\"",
+        "id": "[redacted-email]",
+        "summary": "[redacted-email]",
+        "timeZone": "Asia/Kolkata",
+        "conferenceProperties": {
+          "allowedConferenceSolutionTypes": [
+            "hangoutsMeet"
+          ]
+        }
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/calendar.readonly"
+      ],
+      "available_scopes": []
+    }
+  ],
+  "summary": {
+    "valid": 16,
+    "invalid_endpoint": 0,
+    "insufficient_scopes": 0,
+    "error": 0
+  }
+}
